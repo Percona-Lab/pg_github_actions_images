@@ -143,6 +143,7 @@ jobs:
         include:
           # pg_stat_monitor and pg_tde sanitizers.yml.
           - { flavor: psp, major: 18, cc: clang, build_type: sanitize, ubuntu: '24.04', arch: amd64 }
+          - { flavor: psp, major: 19, cc: clang, build_type: sanitize, ubuntu: '24.04', arch: amd64 }
     steps:
       - name: Check out repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
